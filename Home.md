@@ -36,3 +36,6 @@ Welcome to the Bendigital Wiki!
 ## LMS
 * [How to Install Moodle](https://docs.moodle.org/en/Installing_Moodle)
 
+* [How to install Moodle on a Hestia VPS](https://createyourownonlinecourse.org/1-freedom-to-teach/1-2-how-to-install-moodle-on-a-hestia-vps)
+
+
