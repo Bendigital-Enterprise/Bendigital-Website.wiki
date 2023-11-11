@@ -5,6 +5,7 @@ Welcome to the Bendigital Wiki!
 ## Server OS
 * [How to install Ubuntu Server 20.04 ](https://www.linuxtechi.com/ubuntu-20-04-lts-server-installation-guide/|target='_blank')
 * [Installing php-8](https://www.bennetrichter.de/en/tutorials/apache2-php8-mariadb-phpmyadmin/)
+* [Build a Homelab your own personal tech playground](https://www.geeky-gadgets.com/build-a-homelab/)
 ## Web Control Panels
 * [Free cPanel Alternatives](https://webshanks.com/free-cpanel-alternatives)
 * [5 Free cPanel Alternatives That Will Manage Your Web Apps](https://webshanks.com/free-cpanel-alternatives/)
