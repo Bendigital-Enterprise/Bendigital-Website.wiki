@@ -4,10 +4,11 @@ Welcome to the Bendigital Wiki!
 [Ultimate Guide to Virtualization](https://www.youtube.com/watch?v=Fn96IM9mydI)
 ## Server OS
 [How to install Ubuntu Server 20.04 ](https://www.linuxtechi.com/ubuntu-20-04-lts-server-installation-guide/|target='_blank')
+[Installing php-8](https://www.bennetrichter.de/en/tutorials/apache2-php8-mariadb-phpmyadmin/)
 ## Web Control Panels
 [Free cPanel Alternatives](https://webshanks.com/free-cpanel-alternatives)
 [5 Free cPanel Alternatives That Will Manage Your Web Apps](https://webshanks.com/free-cpanel-alternatives/)
-[How to Install Hestia Control Panel on Contabo Cloud VPS With Debian 11](How to Install Hestia Control Panel on Contabo Cloud VPS With Debian 11)
+[How to Install Hestia Control Panel on Contabo Cloud VPS With Debian 11](https://webshanks.com/setup-hestia-control-panel-on-contabo-cloud-vps/)
 [How to host websites, mails etc on Hestia CP](https://davidbradette.com/Hestia%20Control%20Panel%20%E2%80%93%20Host%20Websites,%20Email,%20DNS,%20Nextcloud,%20Wordpress%20and%20More.html)
 ## Audio & Video Server
 [How to Install Avideo on Ubuntu 20.04 Server](https://www.linuxbabe.com/ubuntu/install-avideo-youphptube-ubuntu-20-04-server)
