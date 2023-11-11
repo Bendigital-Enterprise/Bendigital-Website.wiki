@@ -28,8 +28,7 @@ Welcome to the Bendigital Wiki!
 * [How to Install MediaWiki on Ubuntu 22.04](https://www.atlantic.net/vps-hosting/how-to-install-mediawiki-ubuntu-20-04/)
 * [MediaWiki Guide](https://www.mediawiki.org/wiki/Help:Contents)
 * [How to set up the favicon on MediaWiki](https://www.hostknox.com/knowledgebase/654/How-to-set-and-change-the-favicon-in-MediaWiki.html)
-* [Introduction to Editing with Wiki Markup]
-(https://en.wikipedia.org/wiki/Help:Introduction_to_editing_with_Wiki_Markup/1#:~:text=To%20view%20and%20edit%20a,explained%20later%20in%20this%20tutorial.)
-[BookStack](https://laravel-news.com/bookstack-documentation-wiki-software)
+* [Introduction to Editing with Wiki Markup](https://en.wikipedia.org/wiki/Help:Introduction_to_editing_with_Wiki_Markup/1#:~:text=To%20view%20and%20edit%20a,explained%20later%20in%20this%20tutorial.)
+* [BookStack](https://laravel-news.com/bookstack-documentation-wiki-software)
 
 
