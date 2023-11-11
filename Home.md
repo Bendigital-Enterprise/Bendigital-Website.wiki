@@ -1,10 +1,10 @@
 Welcome to the Bendigital Wiki!
 # "How To" Guides
 ## Virtualization
-[Ultimate Guide to Virtualization](https://www.youtube.com/watch?v=Fn96IM9mydI)
+* [Ultimate Guide to Virtualization](https://www.youtube.com/watch?v=Fn96IM9mydI)
 ## Server OS
-[How to install Ubuntu Server 20.04 ](https://www.linuxtechi.com/ubuntu-20-04-lts-server-installation-guide/|target='_blank')
-[Installing php-8](https://www.bennetrichter.de/en/tutorials/apache2-php8-mariadb-phpmyadmin/)
+* [How to install Ubuntu Server 20.04 ](https://www.linuxtechi.com/ubuntu-20-04-lts-server-installation-guide/|target='_blank')
+* [Installing php-8](https://www.bennetrichter.de/en/tutorials/apache2-php8-mariadb-phpmyadmin/)
 ## Web Control Panels
 * [Free cPanel Alternatives](https://webshanks.com/free-cpanel-alternatives)
 * [5 Free cPanel Alternatives That Will Manage Your Web Apps](https://webshanks.com/free-cpanel-alternatives/)
@@ -20,7 +20,7 @@ Welcome to the Bendigital Wiki!
 # Helpful Software
 ## Audio & Video Server
 ### Personal
-[Ampache ](https://ampache.org/index.html)
+* [Ampache ](https://ampache.org/index.html)
 ### Commercial
 
 ## Wiki
