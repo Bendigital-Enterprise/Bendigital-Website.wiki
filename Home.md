@@ -22,6 +22,7 @@ Welcome to the Bendigital Wiki!
 ## Audio & Video Server
 ### Personal
 * [Ampache ](https://ampache.org/index.html)
+* [Ampache alternatives and similar software solutions](https://selfhosted.libhunt.com/ampache-alternatives)
 ### Commercial
 
 ## Knowledgebase Apps
