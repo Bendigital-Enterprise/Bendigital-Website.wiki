@@ -30,5 +30,6 @@ Welcome to the Bendigital Wiki!
 * [How to set up the favicon on MediaWiki](https://www.hostknox.com/knowledgebase/654/How-to-set-and-change-the-favicon-in-MediaWiki.html)
 * [Introduction to Editing with Wiki Markup](https://en.wikipedia.org/wiki/Help:Introduction_to_editing_with_Wiki_Markup/1#:~:text=To%20view%20and%20edit%20a,explained%20later%20in%20this%20tutorial.)
 * [BookStack](https://laravel-news.com/bookstack-documentation-wiki-software)
-
+## LMS
+* [How to Install Moodle](https://docs.moodle.org/en/Installing_Moodle)
 
