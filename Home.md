@@ -23,7 +23,7 @@ Welcome to the Bendigital Wiki!
 * [Ampache ](https://ampache.org/index.html)
 ### Commercial
 
-## Wiki
+## Knowledgebase Apps
 * [JSPWiki](https://jspwiki-wiki.apache.org/Wiki.jsp?page=Main|target='_blank' )
 * [How to Install MediaWiki on Ubuntu 22.04](https://www.atlantic.net/vps-hosting/how-to-install-mediawiki-ubuntu-20-04/)
 * [MediaWiki Guide](https://www.mediawiki.org/wiki/Help:Contents)
