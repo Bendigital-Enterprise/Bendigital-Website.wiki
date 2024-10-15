@@ -19,6 +19,8 @@ Welcome to the Bendigital Wiki!
 * [How to build a Mail Server on Ubuntu](https://www.tecmint.com/setup-postfix-mail-server-in-ubuntu-debian/|target='_blank')
 * [How to set up mail server on Hestia](https://www.minextuts.com/best-way-to-set-up-smtp-server-on-the-hestia-control-panel/#google_vignette)
 * [How to set up mail server on Hestia](https://www.youtube.com/watch?v=bpom4SSyo-8&list=PLOCyGUq-pr144y51ZIAYLhVfjzB6g64LA)
+## Search Engine
+* [How to build a search engine] (https://stratoflow.com/how-to-build-a-search-engine/)
 # Helpful Software
 ## Audio & Video Server
 ### Personal
