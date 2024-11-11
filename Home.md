@@ -11,6 +11,7 @@ Welcome to the Bendigital Wiki!
 * [5 Free cPanel Alternatives That Will Manage Your Web Apps](https://webshanks.com/free-cpanel-alternatives/)
 * [How to Install Hestia Control Panel on Contabo Cloud VPS With Debian 11](https://webshanks.com/setup-hestia-control-panel-on-contabo-cloud-vps/)
 * [How to host websites, mails etc on Hestia CP](https://davidbradette.com/Hestia%20Control%20Panel%20%E2%80%93%20Host%20Websites,%20Email,%20DNS,%20Nextcloud,%20Wordpress%20and%20More.html)
+* [HestiaCP Guide](https://hestiacp.com/docs/contributing/quick-install-app.html)
 ## Audio & Video Server
 * [How to Install Avideo on Ubuntu 20.04 Server](https://www.linuxbabe.com/ubuntu/install-avideo-youphptube-ubuntu-20-04-server)
 * [How to set up Jellyfin Media Server on Ubuntu 20.04 Server](https://www.linuxbabe.com/ubuntu/install-jellyfin-media-server-ubuntu-20-04 )
